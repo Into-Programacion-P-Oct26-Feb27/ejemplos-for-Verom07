@@ -18,6 +18,7 @@ public class Ejemplo012 {
         String informe = "Ciclo con incremente de contador de 5 en 5";
         int suma1 = 0 ;  
         int suma2 = 0;
+        
       
         for (int i = 0; i < 10; i += 5) {
             informe = String.format("%s%d\n",informe, i);
