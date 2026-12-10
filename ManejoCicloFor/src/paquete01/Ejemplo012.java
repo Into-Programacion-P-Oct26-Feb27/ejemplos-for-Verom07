@@ -22,15 +22,17 @@ public class Ejemplo012 {
         for (int i = 0; i < 10; i += 5) {
             informe = String.format("%s%d\n",informe, i);
             suma1 = suma1 + i;
-            informe = String.format("%sLa suma es:%d\n",informe, suma1);
+            
         }
-        
+        informe = String.format("%sLa suma es:%d\n",informe, suma1);
         informe = String.format("%sCiclo con incremente de contador de 3 en 3", informe);            
         
         for (int i = 0; i < 10; i += 3) {
             informe = String.format("%s%d\n",informe, i);
             suma2 = suma2 + i;
+            
         }
+        informe = String.format("%sLa suma es:%d\n",informe, suma2);
         System.out.printf("%s",informe);
         
     }
